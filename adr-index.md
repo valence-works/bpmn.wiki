@@ -17,6 +17,7 @@ They are short and they take positions. An ADR that hedges is not worth keeping.
 | [0004](adr-0004-capabilities-refuse-at-graph-build-time) | Missing host capabilities refuse at graph-build time |
 | [0005](adr-0005-the-library-owns-a-versioned-payload-format) | The library owns a versioned payload format |
 | [0006](adr-0006-vendor-extensions-are-retained-as-typed-data) | Vendor extensions are retained as typed data |
+| [0007](adr-0007-work-bindings-have-a-json-contract) | Work bindings have a JSON contract |
 
 ## Writing a new one
 

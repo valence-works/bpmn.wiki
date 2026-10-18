@@ -32,4 +32,5 @@
 - [[ADR 0004: Missing host capabilities refuse at graph-build time|adr-0004-capabilities-refuse-at-graph-build-time]]
 - [[ADR 0005: The library owns a versioned payload format|adr-0005-the-library-owns-a-versioned-payload-format]]
 - [[ADR 0006: Vendor extensions are retained as typed data|adr-0006-vendor-extensions-are-retained-as-typed-data]]
+- [[ADR 0007: Work bindings have a JSON contract|adr-0007-work-bindings-have-a-json-contract]]
 - [[Decision records|adr-index]]
