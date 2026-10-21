@@ -33,6 +33,7 @@
 - [[ADR 0005: The library owns a versioned payload format|adr-0005-the-library-owns-a-versioned-payload-format]]
 - [[ADR 0006: Vendor extensions are retained as typed data|adr-0006-vendor-extensions-are-retained-as-typed-data]]
 - [[ADR 0007: Work bindings have a JSON contract|adr-0007-work-bindings-have-a-json-contract]]
+- [[ADR 0010: Work callbacks echo the started token|adr-0010-work-callbacks-echo-the-started-token]]
 - [[ADR 0011: Hosts evaluate condition expressions through a synchronous port|adr-0011-hosts-evaluate-condition-expressions-through-a-synchronous-port]]
 - [[ADR 0012: Hosts and error end events name BPMN errors|adr-0012-hosts-and-error-end-events-name-bpmn-errors]]
 - [[Decision records|adr-index]]
