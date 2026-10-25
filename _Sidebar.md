@@ -37,3 +37,4 @@
 - [[ADR 0011: Hosts evaluate condition expressions through a synchronous port|adr-0011-hosts-evaluate-condition-expressions-through-a-synchronous-port]]
 - [[ADR 0012: Hosts and error end events name BPMN errors|adr-0012-hosts-and-error-end-events-name-bpmn-errors]]
 - [[Decision records|adr-index]]
+- [[Variable read refusals preserve host faults|adr-0008-variable-read-refusals-preserve-host-faults]]
