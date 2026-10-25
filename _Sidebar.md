@@ -36,6 +36,7 @@
 - [[ADR 0010: Work callbacks echo the started token|adr-0010-work-callbacks-echo-the-started-token]]
 - [[ADR 0011: Hosts evaluate condition expressions through a synchronous port|adr-0011-hosts-evaluate-condition-expressions-through-a-synchronous-port]]
 - [[ADR 0012: Hosts and error end events name BPMN errors|adr-0012-hosts-and-error-end-events-name-bpmn-errors]]
+- [[ADR 0013: Host work availability is assessed after import|adr-0013-host-work-availability-is-assessed-after-import]]
 - [[Decision records|adr-index]]
 - [[Raised escalations survive a later fault|adr-0009-raised-escalations-survive-a-later-fault]]
 - [[Variable read refusals preserve host faults|adr-0008-variable-read-refusals-preserve-host-faults]]
