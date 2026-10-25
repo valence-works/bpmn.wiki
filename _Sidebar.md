@@ -40,3 +40,7 @@
 - [[Decision records|adr-index]]
 - [[Raised escalations survive a later fault|adr-0009-raised-escalations-survive-a-later-fault]]
 - [[Variable read refusals preserve host faults|adr-0008-variable-read-refusals-preserve-host-faults]]
+
+**Releases**
+
+- [[BPMN 0.5.0 migration and release notes|releases-0.5.0]]
