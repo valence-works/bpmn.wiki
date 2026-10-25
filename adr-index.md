@@ -19,6 +19,7 @@ They are short and they take positions. An ADR that hedges is not worth keeping.
 | [0006](adr-0006-vendor-extensions-are-retained-as-typed-data) | Vendor extensions are retained as typed data |
 | [0007](adr-0007-work-bindings-have-a-json-contract) | Work bindings have a JSON contract |
 | [0008](adr-0008-variable-read-refusals-preserve-host-faults) | Variable read refusals preserve host faults |
+| [0009](adr-0009-raised-escalations-survive-a-later-fault) | Raised escalations survive a later fault |
 | [0010](adr-0010-work-callbacks-echo-the-started-token) | Work callbacks echo the started token (proposed) |
 | [0011](adr-0011-hosts-evaluate-condition-expressions-through-a-synchronous-port) | Hosts evaluate condition expressions through a synchronous port |
 | [0012](adr-0012-hosts-and-error-end-events-name-bpmn-errors) | Hosts and error end events name BPMN errors |
